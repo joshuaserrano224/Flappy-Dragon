@@ -1,50 +1,7 @@
-# Welcome to your Expo app 👋
+Short Reflection
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+My game idea is called Flappy Dragon. The main idea of the game is simple: the player controls a small dragon that is flying through the air while trying to avoid obstacles. The dragon is always moving forward and slowly falling because of gravity. To keep the dragon in the air, the player needs to tap the screen. Every tap makes the dragon flap its wings and move upward. The challenge is to time the taps properly so the dragon can pass through gaps between obstacles. If the dragon hits an obstacle or falls to the ground, the game immediately ends because the player only has one life. I chose this idea because it fits perfectly with the rule of having only one button, while still making the game fun and a bit challenging.
 
-## Get started
+The most difficult part for me was implementing the game mechanics. Since the dragon and obstacles are always moving, I needed to create a system that constantly updates their positions. This involved using `useEffect` together with timing functions like `setInterval`. At first, it was difficult to make the movement feel smooth while also making sure the game did not break or lag. Another challenge was making sure the game correctly detects when the dragon hits an obstacle. Because everything is moving on the screen, the collision detection needed to be accurate so the game ends at the right moment.
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+If I had more time to improve the game, I would focus on making it look and feel better. For example, I would add sound effects when the dragon flaps its wings or when the player loses the game. I would also improve the animations so the dragon and obstacles move more smoothly. Another feature I would like to add is a **high score system** that saves the player's best score even after restarting the game. Lastly, I would improve the graphics and background to make the game more visually interesting and enjoyable to play.
